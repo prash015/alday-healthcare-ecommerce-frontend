@@ -1,38 +1,37 @@
-.App {
-  text-align: center;
+.product-card {
+  cursor: pointer;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.product-img {
+  transition: transform 0.8s ease;
+  object-fit: cover;
+  height: 350px; /* Consistent height for the grid */
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.product-card:hover .product-img {
+  transform: scale(1.1);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.hover-actions {
+  transition: all 0.3s ease-in-out;
+  transform: translateY(20px);
+}
+
+.product-card:hover .hover-actions {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.product-card .btn {
+  width: 45px;
+  height: 45px;
   display: flex;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  border: none;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.product-card .btn:hover {
+  background-color: #000 !important;
+  color: #fff !important;
 }
